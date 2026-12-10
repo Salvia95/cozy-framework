@@ -49,3 +49,4 @@
 | [0043](0043-declared-behaviors.md) | 화면 안의 동작을 선언으로: 모듈의 동작 명세 `behaviors/{모듈}.yml`이 원본이고 JS는 cozy가 만든다. `cozy attach`, describe·워크벤치의 바인딩과 화면 이벤트, C12·C13 (0032·0040 개정) | 사용자 요청 |
 | [0044](0044-workbench-behavior-editing.md) | 워크벤치에서 화면 안의 동작을 보고 고치기: 명세·만든 JS 소스 보기, 지금 내용으로 채운 고치기 폼(`add`·`remove`·`rename behavior`), 낱말 안내, 새 요소에 붙이기, 앞뒤 비교, dev의 바로 보기, 검사에서 `sync`·`migrate behaviors` (0043 §4, 0036 §1 범위 개정) | 사용자 요청 |
 | [0045](0045-upgrade-command-and-english-help.md) | 판 올리기는 `cozy upgrade` 하나로(`--check`, `cozy update`는 2.x 별칭), GitHub 채널 색인에 이전 릴리스, `cozy help`·`cozy recipes`의 명령 설명은 영어 (0042 §2·§4 개정) | 사용자 지적 |
+| [0046](0046-brand-theme.md) | Cozy 브랜드 테마(제안): 따뜻한 테라코타 primary, 베이지 바탕, 10px 모서리, 부드러운 그림자. `cozy.css` 토큰 블록, 토큰 대비 테스트, primary와 채운 위험 버튼을 한 영역에 두지 않음 (0031 §3, design.md §4·§5 개정) | 사용자 결정 |
